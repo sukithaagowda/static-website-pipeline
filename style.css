@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+main { max-width: 600px; padding: 24px; }
+h1 { color: #38bdf8; }
+.name { margin-top: 32px; color: #94a3b8; }
